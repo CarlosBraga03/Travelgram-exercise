@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -12,9 +14,16 @@
     --skeleton-color: #D9D9D9;
     --text-xolor-primary: #313131;
     --text-color-secondary: #6C6C6C;
+
+    --font-family: "Poppins", sans-serif;
+    --text-lg: bold 32px/125% var(--font-family);
+    --text: 16px/1.5 var(--font-family);
+    --text-md: 14px/170% var(--font-family);
+    --text-sm: 12px/170% var(--font-family);
 }
 
 body {
+    font: var(--text-lg);
     color: var(--text-color-secondary);
     background-color: var(--background-color);
 }
